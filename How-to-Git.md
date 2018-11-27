@@ -7,7 +7,8 @@ This is our repository! Yay!
 * After that, choose a directory in your PC to put the SmartLeg folder.
 
 * So, click 
-![](https://drive.google.com/open?id=1T6zwZ9zmyZ3XEhzpc9MTnvqgRmHfYjMn)
+
+![teste](https://drive.google.com/open?id=1T6zwZ9zmyZ3XEhzpc9MTnvqgRmHfYjMn)
 
 
 
